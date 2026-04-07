@@ -38,12 +38,20 @@ I am a software engineer driven by precision, creativity, and a deep interest in
 ## ⚙️ Tools & Interests
 
 <p align="center">
-  <img src="https://media.giphy.com/media/26tn33aiTi1jkl6H6/giphy.gif" width="70" title="AI Development"/>
-  <img src="https://media.giphy.com/media/l0HlNaQ6gWfllcjDO/giphy.gif" width="70" title="Prompt Engineering"/>
-  <img src="https://media.giphy.com/media/ZVik7pBtu9dNS/giphy.gif" width="70" title="Web Development"/>
+  <img src="https://media.giphy.com/media/26tn33aiTi1jkl6H6/giphy.gif" width="70"/><br/>
+  <b>AI Development</b>
 </p>
 
----
+<p align="center">
+  <img src="https://media.giphy.com/media/l0HlNaQ6gWfllcjDO/giphy.gif" width="70"/><br/>
+  <b>Prompt Engineering</b>
+</p>
+
+<p align="center">
+  <img src="https://media.giphy.com/media/ZVik7pBtu9dNS/giphy.gif" width="70"/><br/>
+  <b>Web Development</b>
+</p>
+
 
 ## 🧠 AI Focus
 
