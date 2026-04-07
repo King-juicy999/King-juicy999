@@ -1,10 +1,7 @@
 <!-- 🔥 CUSTOM GLITCH NAME LOGO -->
-
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Orbitron&size=30&duration=2000&pause=500&color=00F7FF&center=true&vCenter=true&width=800&lines=Gbodogbe+William+Oluwaseyi;SYSTEM+INITIALIZING...;Software+Engineer+%7C+AI+Enthusiast;Prompt+Engineer+%7C+Builder" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Orbitron&size=32&duration=2000&pause=500&color=00F7FF&center=true&vCenter=true&width=800&lines=Gbodogbe+William+Oluwaseyi;SYSTEM+INITIALIZING...;Software+Engineer+%7C+AI+Enthusiast;Prompt+Engineer+%7C+Builder" />
 </p>
-
-<!-- SUBTLE GLITCH BAR -->
 
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=rect&color=0:111111,100:0f2027&height=5&section=header"/>
@@ -12,15 +9,27 @@
 
 ---
 
-## 🚀 About Me
+## 🚀 About Me (Animated Cards)
 
-I am a software engineer focused on building clean, efficient, and impactful systems. I approach development with precision, creativity, and a strong interest in artificial intelligence.
+<p align="center">
+  <img src="https://readme-typing-svg.herokuapp.com?font=Orbitron&size=24&duration=3000&pause=800&color=00F7FF&center=true&vCenter=true&width=650&lines=I+am+a+software+engineer+focused+on+building+clean,+efficient,+and+impactful+systems.;I+approach+development+with+precision,+creativity,+and+a+strong+interest+in+artificial+intelligence." />
+</p>
 
-* 💻 Software Engineer
-* 🧠 AI Enthusiast
-* ✨ Prompt Engineer
-* 🔍 Clean and maintainable code mindset
-* 📈 Constant growth and learning
+<p align="center">
+  <img src="https://media.giphy.com/media/xUPGcmhB4STtMRHu1y/giphy.gif" width="60"/>&nbsp;&nbsp;<b>Software Engineer</b><br/>
+  <img src="https://media.giphy.com/media/l0HlNaQ6gWfllcjDO/giphy.gif" width="60"/>&nbsp;&nbsp;<b>AI Enthusiast</b><br/>
+  <img src="https://media.giphy.com/media/3o7aD2saalBwwftBIY/giphy.gif" width="60"/>&nbsp;&nbsp;<b>Prompt Engineer</b><br/>
+  <img src="https://media.giphy.com/media/26tn33aiTi1jkl6H6/giphy.gif" width="60"/>&nbsp;&nbsp;<b>Clean Code Mindset</b><br/>
+  <img src="https://media.giphy.com/media/ZVik7pBtu9dNS/giphy.gif" width="60"/>&nbsp;&nbsp;<b>Constant Growth & Learning</b>
+</p>
+
+---
+
+## 🧠 Focus (Typing & Animated List)
+
+<p align="center">
+  <img src="https://readme-typing-svg.herokuapp.com?font=Orbitron&size=24&duration=2500&pause=500&color=00F7FF&center=true&vCenter=true&width=600&lines=Designing+Intelligent+Systems;Building+with+AI;Engineering+Precise+Prompts;Turning+Ideas+into+Real-World+Solutions" />
+</p>
 
 ---
 
@@ -58,51 +67,14 @@ I am a software engineer focused on building clean, efficient, and impactful sys
 
 ---
 
-## 🧠 Focus
+## 🤖 AI Core
+
+<p align="center">
+  <img src="https://media.giphy.com/media/3o7aD2saalBwwftBIY/giphy.gif" width="320"/>
+</p>
 
 ```text
 Designing intelligent systems
 Building with AI
 Engineering precise prompts
 Turning ideas into real-world solutions
-```
-
----
-
-## 📊 GitHub Activity
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=King-juicy999&show_icons=true&theme=tokyonight&hide_border=true"/>
-  <br/>
-  <img src="https://streak-stats.demolab.com?user=King-juicy999&theme=tokyonight&hide_border=true"/>
-</p>
-
----
-
-## 🐍 Contribution Activity
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake-dark.svg" />
-</p>
-
----
-
-## 👀 Profile Views
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=King-juicy999&label=PROFILE+VIEWS&color=0e75b6&style=flat"/>
-</p>
-
----
-
-## 🤝 Connect
-
-Open to collaboration, innovation, and building meaningful projects.
-
----
-
-<!-- CLEAN FOOTER -->
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,100:2c5364&height=120&section=footer"/>
-</p>
