@@ -22,24 +22,22 @@
 
 <br/>
 
-<div align="center">
+<p align="center">
+  <img src="https://img.shields.io/badge/ROLE-Software%20Engineer%20%7C%20Team%20Lead-8B5CF6?style=for-the-badge&labelColor=0f0c29"/>
+  <img src="https://img.shields.io/badge/FOCUS-Full%20Stack%20%7C%20AI%20%7C%20Prompt%20Engineering-7C3AED?style=for-the-badge&labelColor=0f0c29"/>
+</p>
 
-```
-╔══════════════════════════════════════════════════════════════╗
-║ > PROFILE LOADED : KING-JUICY999                             ║
-╠══════════════════════════════════════════════════════════════╣
-║ NAME      :  Gbodogbe William Oluwaseyi                      ║
-║ ALIAS     :  King Juicy, Sir William                         ║
-║ ROLE      :  Software Engineer, Team Lead                    ║
-║ SPEC      :  Full Stack, AI Enthusiast, Prompt Engineer      ║
-║ STACK     :  Python, Django, JavaScript, TypeScript, C++     ║
-║ MINDSET   :  Clean code. Precise logic. Real impact.         ║
-║ LOCATION  :  Lagos, Nigeria                                  ║
-║ STATUS    :  [ ############ ] BUILDING                       ║
-╚══════════════════════════════════════════════════════════════╝
-```
+<p align="center">
+  <img src="https://img.shields.io/badge/STACK-Python%20%7C%20Django%20%7C%20JavaScript%20%7C%20TypeScript%20%7C%20C%2B%2B-6D28D9?style=for-the-badge&labelColor=0f0c29"/>
+</p>
 
-</div>
+<p align="center">
+  <img src="https://img.shields.io/badge/BASE-Lagos%2C%20Nigeria-8B5CF6?style=for-the-badge&labelColor=0f0c29"/>
+  <img src="https://img.shields.io/badge/STATUS-Building-7C3AED?style=for-the-badge&labelColor=0f0c29"/>
+  <img src="https://img.shields.io/badge/ALIAS-King%20Juicy%20%7C%20Sir%20William-6D28D9?style=for-the-badge&labelColor=0f0c29"/>
+</p>
+
+<p align="center"><i>Clean code. Precise logic. Real impact.</i></p>
 
 <br/>
 
@@ -113,7 +111,7 @@ backend APIs and intelligent tools, and I lead teams that ship them.
 </h2>
 
 <p align="center">
-These were built with the university developer team, where I served as team lead.<br/>
+These were built with the university developer team, where I held lead roles.<br/>
 Beyond writing code, I coordinated the work, kept the team aligned, and helped get each project shipped.
 </p>
 
@@ -121,9 +119,9 @@ Beyond writing code, I coordinated the work, kept the team aligned, and helped g
 
 | Project | What it is | My role |
 |:---|:---|:---:|
-| **SDC Portal** | Web portal built by the university developer team | `TEAM LEAD` |
+| **SDC Portal** | Web portal built by the university developer team | `BACKEND LEAD` |
 | **PG Portal** | Postgraduate application portal with a Django REST Framework backend | `TEAM LEAD` |
-| **Asset Management Portal** | API backend for tracking and managing organizational assets | `TEAM LEAD` |
+| **Asset Management Portal** | API backend for tracking and managing organizational assets | `BACKEND LEAD` |
 
 </div>
 
